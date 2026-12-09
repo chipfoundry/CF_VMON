@@ -30,7 +30,7 @@ rings `vda_rl` / `vdd_rl` stay wrap SIGNAL ports so OpenLane can route them.
 
 ```bash
 pip install cf-ipm
-ipm install CF_VMON --version 0.2.2
+ipm install CF_VMON --version 0.2.3
 ```
 
 Use `hdl/gl/CF_VMON.v` as the customer blackbox, `layout/lef/CF_VMON.lef`
@@ -123,4 +123,4 @@ In OpenLane / LibreLane, hook chip PDN with
 |---|---|---|
 | 0.2.0 | 2026-09-06 | First SRAM-style PG-wrapped package. |
 | 0.2.1 | 2026-09-26 | Core fill-exclude covers so fillgen does not overwrite the analog. Ideal behavioral model for functional sim. |
-| 0.2.2 | 2026-11-07 | Leaf GDS carries wafflefill so pre-merge density passes, and adds the met3 waffleDrop cover. WaffleDrop still keeps chip fill out of the block. |
+| 0.2.3 | 2026-11-07 | Leaf GDS carries wafflefill so pre-merge density passes, and adds the met3 waffleDrop cover. WaffleDrop still keeps chip fill out of the block. |
